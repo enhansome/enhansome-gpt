@@ -62,15 +62,15 @@ If you created or found any awesome resource about ChatGPT, Your contributions a
 
 ### Python
 
-* [Auto-GPT](https://github.com/Torantulino/Auto-GPT) ⭐ 188,231 | 🐛 796 | 🌐 Python | 📅 2026-11-30 An experimental open-source attempt to make GPT-4 fully autonomous
-* [gpt4free](https://github.com/xtekky/gpt4free) ⭐ 67,133 | 🐛 4 | 🌐 Python | 📅 2026-11-30 decentralising the Ai Industry, free gpt-4/3.5 scripts through several reverse engineered api's ( poe.com, phind.com, chat.openai.com etc...)
-* [privateGPT](https://github.com/imartinez/privateGPT) ⭐ 57,672 | 🐛 35 | 🌐 Python | 📅 2026-11-26 Interact privately with your documents using the power of GPT, 100% privately, no data leaks
-* [FastChat](https://github.com/lm-sys/FastChat) ⭐ 39,551 | 🐛 1,039 | 🌐 Python | 📅 2026-05-01 An open platform for training, serving, and evaluating large language model based chatbots
-* [MiniGPT-4](https://github.com/Vision-CAIR/MiniGPT-4) ⭐ 25,551 | 🐛 375 | 🌐 Python | 📅 2024-09-02 MiniGPT-4: Enhancing Vision-language Understanding with Advanced Large Language Models
-* [GPTCache](https://github.com/zilliztech/GPTCache) ⭐ 8,235 | 🐛 104 | 🌐 Python | 📅 2026-09-22 GPTCache is a library for creating semantic cache to store responses from LLM queries
+* [Auto-GPT](https://github.com/Torantulino/Auto-GPT) ⭐ 188,239 | 🐛 829 | 🌐 Python | 📅 2026-12-01 An experimental open-source attempt to make GPT-4 fully autonomous
+* [gpt4free](https://github.com/xtekky/gpt4free) ⭐ 67,149 | 🐛 5 | 🌐 Python | 📅 2026-11-30 decentralising the Ai Industry, free gpt-4/3.5 scripts through several reverse engineered api's ( poe.com, phind.com, chat.openai.com etc...)
+* [privateGPT](https://github.com/imartinez/privateGPT) ⭐ 57,670 | 🐛 36 | 🌐 Python | 📅 2026-12-01 Interact privately with your documents using the power of GPT, 100% privately, no data leaks
+* [FastChat](https://github.com/lm-sys/FastChat) ⭐ 39,549 | 🐛 1,039 | 🌐 Python | 📅 2026-05-01 An open platform for training, serving, and evaluating large language model based chatbots
+* [MiniGPT-4](https://github.com/Vision-CAIR/MiniGPT-4) ⭐ 25,549 | 🐛 375 | 🌐 Python | 📅 2024-09-02 MiniGPT-4: Enhancing Vision-language Understanding with Advanced Large Language Models
+* [GPTCache](https://github.com/zilliztech/GPTCache) ⭐ 8,234 | 🐛 104 | 🌐 Python | 📅 2026-09-22 GPTCache is a library for creating semantic cache to store responses from LLM queries
 * [gpt4free-ts](https://github.com/xiangsx/gpt4free-ts) ⭐ 7,636 | 🐛 48 | 🌐 TypeScript | 📅 2024-09-04 Providing a free OpenAI GPT-4 API ! This is a replication project for the typescript version of xtekky/gpt4free
-* [xiaogpt](https://github.com/yihong0618/xiaogpt) ⭐ 7,090 | 🐛 58 | 🌐 Python | 📅 2026-11-20 Play ChatGPT with xiaomi AI speaker
-* [DemoGPT](https://github.com/melih-unsal/DemoGPT) ⭐ 1,904 | 🐛 10 | 🌐 Python | 📅 2026-04-01 🧩 DemoGPT enables you to create quick demos by just using prompts.
+* [xiaogpt](https://github.com/yihong0618/xiaogpt) ⭐ 7,103 | 🐛 58 | 🌐 Python | 📅 2026-11-20 Play ChatGPT with xiaomi AI speaker
+* [DemoGPT](https://github.com/melih-unsal/DemoGPT) ⭐ 1,905 | 🐛 10 | 🌐 Python | 📅 2026-04-01 🧩 DemoGPT enables you to create quick demos by just using prompts.
 * [openai-quickstart-python](https://github.com/openai/openai-quickstart-python) ⭐ 1,833 | 🐛 5 | 📅 2024-06-14 Python example app from the OpenAI API quickstart tutorial
 * [chatgpt-tool-hub](https://github.com/goldfishh/chatgpt-tool-hub) ⭐ 1,261 | 🐛 45 | 🌐 Python | 📅 2024-01-17 An open-source chatgpt tool ecosystem where you can combine tools with chatgpt and use natural language to do anything.
 * [ChatGPT-Paper-Reader](https://github.com/talkingwallace/ChatGPT-Paper-Reader) ⭐ 753 | 🐛 16 | 🌐 Python | 📅 2024-02-20 This repository provides a simple interface that utilizes the gpt-3.5-turbo model to read academic papers in PDF format locally
@@ -84,7 +84,7 @@ If you created or found any awesome resource about ChatGPT, Your contributions a
 
 ### Go
 
-* [Casibase](https://github.com/casibase/casibase) ⭐ 5,760 | 🐛 49 | 🌐 Go | 📅 2026-11-06 Casibase provides an open source LangChain-like AI knowledge database and chatbot built using Golang with Admin UI and multi-model support (DeepSeek R1, ChatGPT, Claude, Llama 3, HuggingFace, etc.). Ability to provide AI-driven smart replies.
+* [Casibase](https://github.com/casibase/casibase) ⭐ 5,761 | 🐛 49 | 🌐 Go | 📅 2026-11-06 Casibase provides an open source LangChain-like AI knowledge database and chatbot built using Golang with Admin UI and multi-model support (DeepSeek R1, ChatGPT, Claude, Llama 3, HuggingFace, etc.). Ability to provide AI-driven smart replies.
 * [doctorgpt](https://github.com/ingyamilmolinar/doctorgpt) ⭐ 209 | 🐛 0 | 🌐 Go | 📅 2023-05-10 DoctorGPT is a lightweight self-contained binary that monitors your application logs for problems and diagnoses them.
 
 ### Kotlin
@@ -97,16 +97,16 @@ If you created or found any awesome resource about ChatGPT, Your contributions a
 
 ## API tools
 
-* [Embedchain](https://github.com/embedchain/embedchain) ⭐ 69,638 | 🐛 1,035 | 🌐 Python | 📅 2026-11-27: Framework to create ChatGPT like bots over your dataset.
-* [chatgpt-clone](https://github.com/danny-avila/chatgpt-clone) ⭐ 47,655 | 🐛 1,095 | 🌐 TypeScript | 📅 2026-11-30 Clone of ChatGPT, uses official model, reverse-engineered UI, with AI model switching, message search, and prompt templates
-* [one-api](https://github.com/songquanpeng/one-api) ⭐ 37,485 | 🐛 1,043 | 🌐 JavaScript | 📅 2026-01-09: OpenAI key management & redistribution system, using a single API for all LLMs, and features an English UI.
+* [Embedchain](https://github.com/embedchain/embedchain) ⭐ 69,833 | 🐛 1,049 | 🌐 Python | 📅 2026-11-27: Framework to create ChatGPT like bots over your dataset.
+* [chatgpt-clone](https://github.com/danny-avila/chatgpt-clone) ⭐ 47,714 | 🐛 1,100 | 🌐 TypeScript | 📅 2026-12-01 Clone of ChatGPT, uses official model, reverse-engineered UI, with AI model switching, message search, and prompt templates
+* [one-api](https://github.com/songquanpeng/one-api) ⭐ 37,497 | 🐛 1,043 | 🌐 JavaScript | 📅 2026-01-09: OpenAI key management & redistribution system, using a single API for all LLMs, and features an English UI.
 * [Unofficial API in Python](https://github.com/acheong08/ChatGPT) ⚠️ Archived Reverse engineered ChatGPT API
 * [Unofficial API in JS/TS](https://github.com/transitive-bullshit/chatgpt-api) ⚠️ Archived Node.js client for the official ChatGPT API.
-* [TLS-based API (Python)](https://github.com/rawandahmad698/PyChatGPT) ⭐ 4,178 | 🐛 35 | 🌐 Python | 📅 2026-07-19 Python client for the unofficial ChatGPT API with auto token regeneration, conversation tracking, proxy support and more.
-* [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) ⭐ 1,251 | 🐛 3 | 🌐 TypeScript | 📅 2026-10-01 - Records a coding-agent session below the harness, then replays it offline with the network off or forks it from any step onto a different model. Ships an MCP server. Apache-2.0.
+* [TLS-based API (Python)](https://github.com/rawandahmad698/PyChatGPT) ⭐ 4,177 | 🐛 35 | 🌐 Python | 📅 2026-07-19 Python client for the unofficial ChatGPT API with auto token regeneration, conversation tracking, proxy support and more.
+* [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) ⭐ 1,258 | 🐛 3 | 🌐 TypeScript | 📅 2026-10-01 - Records a coding-agent session below the harness, then replays it offline with the network off or forks it from any step onto a different model. Ships an MCP server. Apache-2.0.
 * [This repo is unofficial ChatGPT api](https://github.com/taranjeet/chatgpt-api) ⭐ 701 | 🐛 13 | 🌐 Python | 📅 2023-07-10 It is based on Daniel Gross's WhatsApp GPT
 * [toolkit-ai](https://github.com/hey-pal/toolkit-ai) ⭐ 527 | 🐛 4 | 🌐 TypeScript | 📅 2023-04-19 AI-agents that automatically generate and use Langchain Tools and ChatGPT plugins
-* [DelphiOpenAI](https://github.com/HemulGM/DelphiOpenAI) ⭐ 319 | 🐛 1 | 🌐 Pascal | 📅 2026-11-29 OpenAI API client for Delphi. Use ChatGPT, DALL-E and other products
+* [DelphiOpenAI](https://github.com/HemulGM/DelphiOpenAI) ⭐ 320 | 🐛 1 | 🌐 Pascal | 📅 2026-11-29 OpenAI API client for Delphi. Use ChatGPT, DALL-E and other products
 * [whetstone.chatgpt](https://github.com/johniwasz/whetstone.chatgpt) ⚠️ Archived A simple light-weight library that wraps the GPT-3 API with support for dependency injection
 * [Unofficial API in Dart](https://github.com/MisterJimson/chatgpt_api_dart) ⭐ 56 | 🐛 0 | 🌐 C++ | 📅 2022-12-06 Dart client for the unofficial ChatGPT API
 * [A Java Version ChatGPT SDK](https://github.com/swordintent/chatgpt-web-api) ⚠️ Archived A Java Version ChatGPT SDK
@@ -130,11 +130,11 @@ If you created or found any awesome resource about ChatGPT, Your contributions a
 
 ## Browser Extensions
 
-* [openai-translator](https://github.com/yetone/openai-translator) ⭐ 25,093 | 🐛 525 | 🌐 TypeScript | 📅 2026-11-25 A Chrome extension for word translation based on ChatGPT API
-* [chat-gpt-google-extension](https://github.com/wong2/chat-gpt-google-extension) ⭐ 12,996 | 🐛 106 | 🌐 TypeScript | 📅 2024-08-14 Extension to display ChatGPT response alongside Google Search results
-* [ChatGPT for Twitter](https://github.com/wong2/chat-gpt-google-extension) ⭐ 12,996 | 🐛 106 | 🌐 TypeScript | 📅 2024-08-14 Chrome extension to generate tweets/replies to tweets in different moods and by optionally giving instructions
-* [chatGPTBox](https://github.com/josStorer/chatGPTBox) ⭐ 10,787 | 🐛 234 | 🌐 JavaScript | 📅 2026-11-30 Integrating ChatGPT into your browser deeply, everything you need is here
-* [WebChatGPT](https://github.com/qunash/chatgpt-advanced/) ⭐ 6,411 | 🐛 96 | 🌐 TypeScript | 📅 2024-08-13 augment your prompts to ChatGPT with web search results
+* [openai-translator](https://github.com/yetone/openai-translator) ⭐ 25,095 | 🐛 524 | 🌐 TypeScript | 📅 2026-12-01 A Chrome extension for word translation based on ChatGPT API
+* [chat-gpt-google-extension](https://github.com/wong2/chat-gpt-google-extension) ⭐ 12,997 | 🐛 106 | 🌐 TypeScript | 📅 2024-08-14 Extension to display ChatGPT response alongside Google Search results
+* [ChatGPT for Twitter](https://github.com/wong2/chat-gpt-google-extension) ⭐ 12,997 | 🐛 106 | 🌐 TypeScript | 📅 2024-08-14 Chrome extension to generate tweets/replies to tweets in different moods and by optionally giving instructions
+* [chatGPTBox](https://github.com/josStorer/chatGPTBox) ⭐ 10,789 | 🐛 235 | 🌐 JavaScript | 📅 2026-11-30 Integrating ChatGPT into your browser deeply, everything you need is here
+* [WebChatGPT](https://github.com/qunash/chatgpt-advanced/) ⭐ 6,410 | 🐛 96 | 🌐 TypeScript | 📅 2024-08-13 augment your prompts to ChatGPT with web search results
 * [chatgpt-google-summary-extension](https://github.com/sparticleinc/chatgpt-google-summary-extension) ⭐ 2,066 | 🐛 85 | 🌐 TypeScript | 📅 2024-10-14 view ChatGPT summaries alongside Google search results and YouTube videos, also supports Yahoo!
 * [ChatGPT-pdf](https://github.com/liady/ChatGPT-pdf) ⭐ 1,476 | 🐛 35 | 🌐 JavaScript | 📅 2023-04-12 Extension to add share abilities to ChatGPT (PDF, PNG or a sharable link
 * [ChatGPT-Prompt-Genius](https://github.com/benf2004/ChatGPT-Prompt-Genius) ⭐ 1,312 | 🐛 2 | 🌐 TypeScript | 📅 2026-10-01 Multi-purpose ChatGPT Chrome Extension
@@ -142,7 +142,7 @@ If you created or found any awesome resource about ChatGPT, Your contributions a
 * [summarize.site](https://github.com/clmnin/summarize.site) ⭐ 752 | 🐛 3 | 🌐 JavaScript | 📅 2023-09-13 Summarize web pages using OpenAI ChatGPT
 * [codereview.gpt](https://github.com/sturdy-dev/codereview.gpt) ⭐ 608 | 🐛 15 | 🌐 JavaScript | 📅 2024-08-12 Reviews your Pull Requests using ChatGPT so that you can pretend to work.
 * [ChatGPT\_Extension](https://github.com/kazuki-sf/ChatGPT_Extension) ⭐ 457 | 🐛 4 | 🌐 HTML | 📅 2023-06-02 Chrome extension to open a ChatGPT popup (basically [a bookmark](https://github.com/kazuki-sf/ChatGPT_Extension/issues/6) ⭐ 457 | 🐛 4 | 🌐 HTML | 📅 2023-06-02)
-* [chatgpt-enhancement-extension](https://github.com/sailist/chatgpt-enhancement-extension) ⭐ 328 | 🐛 4 | 🌐 TypeScript | 📅 2023-04-19 An all-in-one plugin to improve your ChatGPT experience
+* [chatgpt-enhancement-extension](https://github.com/sailist/chatgpt-enhancement-extension) ⭐ 327 | 🐛 4 | 🌐 TypeScript | 📅 2023-04-19 An all-in-one plugin to improve your ChatGPT experience
 * [ChassistantGPT](https://github.com/idosal/assistant-chat-gpt) ⭐ 239 | 🐛 4 | 🌐 JavaScript | 📅 2023-04-04 embeds ChatGPT as a hands-free voice assistant in the background
 * [GPT-Prompter](https://github.com/giosilvi/GPT-Prompter) ⚠️ Archived Browser extension to get a fast prompt (of the selected text) for OpenAI\`s GPT-3 & ChatGPT API . Available in the Chrome web store and Firefox browser add-ons
 * [gpt2markdown](https://github.com/0xreeko/gpt2markdown) ⭐ 93 | 🐛 6 | 🌐 JavaScript | 📅 2023-04-27 A browser extension that exports your ChatGPT conversations to Markdown format
@@ -163,10 +163,10 @@ If you created or found any awesome resource about ChatGPT, Your contributions a
 
 ## Desktop Applications
 
-* [Multi-platform desktop app (Windows, Mac, Linux)](https://github.com/lencx/ChatGPT) ⭐ 54,690 | 🐛 967 | 🌐 Rust | 📅 2024-08-29 powered by ChatGPT & Tauri
-* [BingGPT](https://github.com/dice2o/BingGPT) ⭐ 8,837 | 🐛 240 | 🌐 JavaScript | 📅 2024-02-08  chat with Bing on Windows/MacOS/Linux without installing Microsoft Edge or browser plugins. Export full conversation to Markdown, PNG or PDF.
+* [Multi-platform desktop app (Windows, Mac, Linux)](https://github.com/lencx/ChatGPT) ⭐ 54,690 | 🐛 966 | 🌐 Rust | 📅 2024-08-29 powered by ChatGPT & Tauri
+* [BingGPT](https://github.com/dice2o/BingGPT) ⭐ 8,839 | 🐛 240 | 🌐 JavaScript | 📅 2024-02-08  chat with Bing on Windows/MacOS/Linux without installing Microsoft Edge or browser plugins. Export full conversation to Markdown, PNG or PDF.
 * [chatgpt-mac](https://github.com/vincelwt/chatgpt-mac) ⚠️ Archived ChatGPT for Mac, living in your menubar
-* [Locally Uncensored](https://github.com/PurpleDoubleD/locally-uncensored) ⭐ 4,795 | 🐛 27 | 🌐 TypeScript | 📅 2026-11-24 Open-source desktop app for running uncensored AI models locally. Chat, image generation, and video generation — fully private and offline. Built with Tauri, React, Ollama, and ComfyUI.
+* [Locally Uncensored](https://github.com/PurpleDoubleD/locally-uncensored) ⭐ 4,824 | 🐛 27 | 🌐 TypeScript | 📅 2026-11-24 Open-source desktop app for running uncensored AI models locally. Chat, image generation, and video generation — fully private and offline. Built with Tauri, React, Ollama, and ComfyUI.
 * [cheetah](https://github.com/leetcode-mafia/cheetah) ⭐ 4,246 | 🐛 20 | 🌐 Swift | 📅 2025-01-14 Whisper & GPT-based app for passing remote SWE interviews
 * [free-chatgpt-client-pub](https://github.com/akl7777777/free-chatgpt-client-pub) ⭐ 2,010 | 🐛 6 | 🌐 JavaScript | 📅 2025-06-13 A free chatgpt client, no need for a key, no need to log in
 * [ChatGPT Desktop App](https://github.com/sonnylazuardi/chatgpt-desktop) ⭐ 1,995 | 🐛 39 | 🌐 Rust | 📅 2023-12-23  Windows/MacOS/Linux desktop menubar app using tauri & rust.
@@ -183,20 +183,20 @@ If you created or found any awesome resource about ChatGPT, Your contributions a
 
 ### Emacs
 
-* [gptel](https://github.com/karthink/gptel) ⭐ 3,572 | 🐛 208 | 🌐 Emacs Lisp | 📅 2026-11-30 GPTel is a simple Large Language Model chat client for Emacs, with support for multiple models and backends.
+* [gptel](https://github.com/karthink/gptel) ⭐ 3,574 | 🐛 207 | 🌐 Emacs Lisp | 📅 2026-11-30 GPTel is a simple Large Language Model chat client for Emacs, with support for multiple models and backends.
 * [chatgpt-shell](https://github.com/xenodium/chatgpt-shell) ⭐ 1,210 | 🐛 60 | 🌐 Emacs Lisp | 📅 2026-09-18 ChatGPT and DALL-E Emacs shells + Org Babel.
 * [org-ai](https://github.com/rksm/org-ai) ⭐ 823 | 🐛 45 | 🌐 Emacs Lisp | 📅 2026-01-07 Minor mode for Emacs org-mode that provides access to generative AI models.
 
 ### VSCode
 
 * [ChatGPT VSCode](https://github.com/mpociot/chatgpt-vscode) ⭐ 4,908 | 🐛 52 | 🌐 TypeScript | 📅 2023-09-29  VSCode extension ([demo](https://twitter.com/marcelpociot/status/1599180144551526400))
-* [vscode-chatgpt](https://github.com/gencay/vscode-chatgpt) ⭐ 3,442 | 🐛 3 | 🌐 TypeScript | 📅 2023-04-18 The extension is pair-programmed with ChatGPT
+* [vscode-chatgpt](https://github.com/gencay/vscode-chatgpt) ⭐ 3,441 | 🐛 3 | 🌐 TypeScript | 📅 2023-04-18 The extension is pair-programmed with ChatGPT
 * [chatgpt-vscode-plugin](https://github.com/barnesoir/chatgpt-vscode-plugin) ⚠️ Archived A VS code plugin for ChatGPT built by ChatGPT
 
 ### Jetbrains
 
-* [Jetbrains IDE plugin](https://github.com/dromara/ChatGPT) ⭐ 1,060 | 🐛 14 | 🌐 Java | 📅 2024-10-10  A ChatGPT plugin for JetBrains IDEs (using OpenAI's API)
-* [a plugin for JetBrains series IDE](https://github.com/dromara/ChatGPT) ⭐ 1,060 | 🐛 14 | 🌐 Java | 📅 2024-10-10 This project is a plugin that supports ChatGPT running on JetBrains series IDE.
+* [Jetbrains IDE plugin](https://github.com/dromara/ChatGPT) ⭐ 1,058 | 🐛 14 | 🌐 Java | 📅 2024-10-10  A ChatGPT plugin for JetBrains IDEs (using OpenAI's API)
+* [a plugin for JetBrains series IDE](https://github.com/dromara/ChatGPT) ⭐ 1,058 | 🐛 14 | 🌐 Java | 📅 2024-10-10 This project is a plugin that supports ChatGPT running on JetBrains series IDE.
 * [Jetbrains IDE plugin](https://github.com/LiLittleCat/intellij-chatgpt) ⚠️ Archived  A ChatGPT plugin for JetBrains IDE (webview)
 
 ### Other
@@ -208,22 +208,22 @@ If you created or found any awesome resource about ChatGPT, Your contributions a
 
 ## Chat bots
 
-* [gpt4all](https://github.com/nomic-ai/gpt4all) ⭐ 77,337 | 🐛 772 | 🌐 C++ | 📅 2025-05-27 a chatbot trained on a massive collection of clean assistant data including code, stories and dialogue
-* [chatgpt-on-wechat](https://github.com/zhayujie/chatgpt-on-wechat) ⭐ 48,138 | 🐛 54 | 🌐 Python | 📅 2026-11-29 Wechat robot based on ChatGPT, which using OpenAI api and itchat library
+* [gpt4all](https://github.com/nomic-ai/gpt4all) ⭐ 77,336 | 🐛 772 | 🌐 C++ | 📅 2025-05-27 a chatbot trained on a massive collection of clean assistant data including code, stories and dialogue
+* [chatgpt-on-wechat](https://github.com/zhayujie/chatgpt-on-wechat) ⭐ 48,156 | 🐛 64 | 🌐 Python | 📅 2026-12-01 Wechat robot based on ChatGPT, which using OpenAI api and itchat library
 * [gpt4-pdf-chatbot-langchain](https://github.com/mayooear/gpt4-pdf-chatbot-langchain) ⚠️ Archived GPT4 & LangChain Chatbot for large PDF docs
-* [wechat-chatgpt](https://github.com/fuergaosi233/wechat-chatgpt) ⭐ 13,226 | 🐛 54 | 🌐 TypeScript | 📅 2024-05-20 Use ChatGPT On Wechat via wechaty
-* [ChatGPT-wechat-bot](https://github.com/AutumnWhj/ChatGPT-wechat-bot) ⭐ 4,711 | 🐛 105 | 🌐 TypeScript | 📅 2025-10-23 ChatGPT for Wechat
+* [wechat-chatgpt](https://github.com/fuergaosi233/wechat-chatgpt) ⭐ 13,224 | 🐛 54 | 🌐 TypeScript | 📅 2024-05-20 Use ChatGPT On Wechat via wechaty
+* [ChatGPT-wechat-bot](https://github.com/AutumnWhj/ChatGPT-wechat-bot) ⭐ 4,710 | 🐛 105 | 🌐 TypeScript | 📅 2025-10-23 ChatGPT for Wechat
 * [myGPTReader](https://github.com/madawei2699/myGPTReader) ⚠️ Archived - Slack bot that can read any webpage, YouTube video, or document and summarize it. Voice output. Chinese support.
 * [node-chatgpt-api](https://github.com/waylaidwanderer/node-chatgpt-api) ⭐ 4,140 | 🐛 60 | 🌐 JavaScript | 📅 2024-01-27 A ChatGPT implementation with support for Bing's GPT-4 version of ChatGPT
-* [Go Telegram bot](https://github.com/m1guelpf/chatgpt-telegram) ⭐ 3,873 | 🐛 60 | 🌐 Go | 📅 2023-04-10 Run your own GPTChat Telegram bot, with a single command!
+* [Go Telegram bot](https://github.com/m1guelpf/chatgpt-telegram) ⭐ 3,872 | 🐛 60 | 🌐 Go | 📅 2023-04-10 Run your own GPTChat Telegram bot, with a single command!
 * [WhatsApp bot](https://github.com/danielgross/whatsapp-gpt) ⭐ 3,050 | 🐛 68 | 🌐 Go | 📅 2024-04-26 gpt for whatsapp
 * [chatGPT-discord-bot](https://github.com/Zero6992/chatGPT-discord-bot) ⭐ 2,732 | 🐛 1 | 🌐 Python | 📅 2026-09-12 Integrate ChatGPT into your own discord bot
 * [chatGPT-telegram-bot](https://github.com/altryne/chatGPT-telegram-bot) ⭐ 1,627 | 🐛 34 | 🌐 Python | 📅 2023-03-01 This is a very early attempt at having chatGPT work within a telegram bot
-* [raycast-g4f Extension (unofficial)](https://github.com/XInTheDark/raycast-g4f) ⭐ 1,088 | 🐛 20 | 🌐 JavaScript | 📅 2025-12-20 Use many GPT models completely for free, on Raycast. NO API Key required!
+* [raycast-g4f Extension (unofficial)](https://github.com/XInTheDark/raycast-g4f) ⭐ 1,087 | 🐛 20 | 🌐 JavaScript | 📅 2025-12-20 Use many GPT models completely for free, on Raycast. NO API Key required!
 * [For personal WeChat ChatGPT access](https://github.com/djun/wechatbot) ⭐ 953 | 🐛 7 | 📅 2023-12-10 Access ChatGPT for personal WeChat
 * [Twitter Bot](https://github.com/transitive-bullshit/chatgpt-twitter-bot) ⭐ 753 | 🐛 3 | 🌐 TypeScript | 📅 2024-07-22 Twitter bot powered by OpenAI's ChatGPT API. It's aliveeeee 🤖
 * [RayCast Extension (unofficial)](https://github.com/abielzulio/chatgpt-raycast) ⭐ 611 | 🐛 8 | 🌐 TypeScript | 📅 2024-05-02 ChatGPT raycast extension
-* [ChatGPT Q\&A assistant](https://github.com/fuzhengwei/chatbot-api) ⭐ 585 | 🐛 3 | 🌐 Java | 📅 2023-10-15 ChatGPT AI Q & A Assistant
+* [ChatGPT Q\&A assistant](https://github.com/fuzhengwei/chatbot-api) ⭐ 586 | 🐛 3 | 🌐 Java | 📅 2023-10-15 ChatGPT AI Q & A Assistant
 * [ChatGPT for Slack Bot](https://github.com/pedrorito/ChatGPTSlackBot) ⭐ 383 | 🐛 2 | 🌐 Python | 📅 2023-05-10 🤖 A Slack bot that integrates with OpenAI's ChatGPT to provide answers, written in Python
 * [Serverless Telegram bot](https://github.com/franalgaba/chatgpt-telegram-bot-serverless) ⭐ 319 | 🐛 4 | 🌐 Python | 📅 2023-09-22 ChatGPT Telegram Bot running in AWS Lambda
 * [chatgpt-for-chatbot-feishu](https://github.com/go-zoox/chatgpt-for-chatbot-feishu) ⭐ 312 | 🐛 9 | 🌐 Go | 📅 2025-02-25 chatgpt for chatbot feishu
@@ -240,9 +240,9 @@ If you created or found any awesome resource about ChatGPT, Your contributions a
 
 ## Extend ChatGPT Feature
 
-* [DocsGPT](https://github.com/arc53/DocsGPT) ⭐ 18,390 | 🐛 77 | 🌐 Python | 📅 2026-11-29 GPT-powered chat for documentation search & assistance
-* [roomGPT](https://github.com/Nutlope/roomGPT) ⭐ 10,729 | 🐛 37 | 🌐 TypeScript | 📅 2024-04-20 Upload a photo of your room to generate your dream room with AI
-* [ai-research-for-practise](https://github.com/phodal/ai-research-for-practise) ⭐ 5,697 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2023-03-11 A powerful image generation model, can through the study of the evolution of an image to generate a new image
+* [DocsGPT](https://github.com/arc53/DocsGPT) ⭐ 18,390 | 🐛 97 | 🌐 Python | 📅 2026-12-01 GPT-powered chat for documentation search & assistance
+* [roomGPT](https://github.com/Nutlope/roomGPT) ⭐ 10,730 | 🐛 37 | 🌐 TypeScript | 📅 2024-04-20 Upload a photo of your room to generate your dream room with AI
+* [ai-research-for-practise](https://github.com/phodal/ai-research-for-practise) ⭐ 5,701 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2023-03-11 A powerful image generation model, can through the study of the evolution of an image to generate a new image
 * [twitterbio](https://github.com/Nutlope/twitterbio) ⭐ 1,765 | 🐛 26 | 🌐 TypeScript | 📅 2026-10-23 Generate your Twitter bio with OpenAI and Vercel Edge Functions
 * [shareGPT](https://github.com/domeccleston/sharegpt) ⚠️ Archived permanent links to your conversations
 * [Kubectl OpenAI plugin](https://github.com/sozercan/kubectl-ai) ⭐ 1,193 | 🐛 15 | 🌐 Go | 📅 2025-01-27 This project is a kubectl plugin to generate and apply Kubernetes manifests using OpenAI GPT
@@ -255,23 +255,23 @@ If you created or found any awesome resource about ChatGPT, Your contributions a
 
 ## Web applications
 
-* [ChatGPT-Next-Web](https://github.com/Yidadaa/ChatGPT-Next-Web) ⭐ 88,988 | 🐛 876 | 🌐 TypeScript | 📅 2026-10-20 One-Click to deploy your own ChatGPT web UI
+* [ChatGPT-Next-Web](https://github.com/Yidadaa/ChatGPT-Next-Web) ⭐ 88,997 | 🐛 875 | 🌐 TypeScript | 📅 2026-10-20 One-Click to deploy your own ChatGPT web UI
 
-* [chatgpt\_academic](https://github.com/binary-husky/chatgpt_academic) ⭐ 71,737 | 🐛 331 | 🌐 Python | 📅 2026-01-25 Specialized ChatGPT extension for scientific research work, optimized for enhancing the experience of polishing academic papers
+* [chatgpt\_academic](https://github.com/binary-husky/chatgpt_academic) ⭐ 71,746 | 🐛 331 | 🌐 Python | 📅 2026-01-25 Specialized ChatGPT extension for scientific research work, optimized for enhancing the experience of polishing academic papers
 
 * [AgentGPT](https://github.com/reworkd/AgentGPT) ⚠️ Archived 🤖 Assemble, configure, and deploy autonomous AI Agents in your browser.
 
-* [chatbot-ui](https://github.com/mckaywrigley/chatbot-ui) ⭐ 33,309 | 🐛 245 | 🌐 TypeScript | 📅 2024-08-03 An open source ChatGPT UI
+* [chatbot-ui](https://github.com/mckaywrigley/chatbot-ui) ⭐ 33,306 | 🐛 245 | 🌐 TypeScript | 📅 2024-08-03 An open source ChatGPT UI
 
 * [ChatALL](https://github.com/sunner/ChatALL) ⚠️ Archived Concurrently chat with ChatGPT, Bing Chat, bard, Alpaca, Vincuna, Claude, ChatGLM, MOSS, iFlytek Spark, ERNIE and more, discover the best answers
 
-* [BibiGPT](https://github.com/JimmyLv/BibiGPT) ⭐ 6,293 | 🐛 42 | 🌐 TypeScript | 📅 2026-11-04 One-click summary for video & audio content: Bilibili | YouTube | Websites丨Podcasts | Meetings | Local files, etc
+* [BibiGPT](https://github.com/JimmyLv/BibiGPT) ⭐ 6,296 | 🐛 42 | 🌐 TypeScript | 📅 2026-11-04 One-click summary for video & audio content: Bilibili | YouTube | Websites丨Podcasts | Meetings | Local files, etc
 
 * [chatgpt-vercel](https://github.com/ourongxing/chatgpt-vercel) ⚠️ Archived Elegant and Powerfull. Powered by OpenAI and Vercel
 
 * [examor](https://github.com/codeacme17/examor) ⭐ 1,071 | 🐛 2 | 🌐 TypeScript | 📅 2025-06-18 A website application that allows you to take exams based on your knowledge notes. Let you really remember what you have learned and written.
 
-* [Agent QA](https://github.com/vostride/agent-qa) ⭐ 828 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-24 - Source-available QA agent for natural-language web and mobile tests using OpenAI-compatible models, with persistent test memory, a dashboard, CLI, and MCP server.
+* [Agent QA](https://github.com/vostride/agent-qa) ⭐ 829 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-24 - Source-available QA agent for natural-language web and mobile tests using OpenAI-compatible models, with persistent test memory, a dashboard, CLI, and MCP server.
 
 * [chatgpt-i18n](https://github.com/ObservedObserver/chatgpt-i18n) ⭐ 804 | 🐛 17 | 🌐 TypeScript | 📅 2026-10-16 Translate your locale json files with AI assistance
 
@@ -279,9 +279,9 @@ If you created or found any awesome resource about ChatGPT, Your contributions a
 
 * [eslint-gpt](https://github.com/ycjcl868/eslint-gpt) ⭐ 209 | 🐛 0 | 🌐 TypeScript | 📅 2024-09-22 Generate your eslint rule with OpenAI and Vercel Edge Functions
 
-* [FastGPT](https://github.com/c121914yu/FastGPT) ⭐ 190 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-29 A platform to quickly use the openai api. Support one-click construction of AI knowledge base, support multi-user, multi-model management.
+* [FastGPT](https://github.com/c121914yu/FastGPT) ⭐ 190 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-01 A platform to quickly use the openai api. Support one-click construction of AI knowledge base, support multi-user, multi-model management.
 
-* [ENZO](https://github.com/theguysudo/ENZO) ⭐ 123 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-29 - Self-hosted, open-source AI workspace with chat, agents, and skills, running entirely on your own provider API keys (BYOK).
+* [ENZO](https://github.com/theguysudo/ENZO) ⭐ 124 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-30 - Self-hosted, open-source AI workspace with chat, agents, and skills, running entirely on your own provider API keys (BYOK).
 
 * [Promptsandbox.io](https://github.com/eg9y/promptsandbox.io) ⭐ 21 | 🐛 5 | 🌐 TypeScript | 📅 2023-05-29 Node-based visual programming tool to create dynamic OpenAI API workflows
 
@@ -313,15 +313,15 @@ If you created or found any awesome resource about ChatGPT, Your contributions a
 
 ## CLI tools
 
-* [Jev Social](https://github.com/socai-io/jev-social) ⭐ 224 | 🐛 13 | 🌐 JavaScript | 📅 2026-11-08 - Read-only social research agent where Jev chooses bounded operations, the local `socai CLI` drives signed-in Chrome on Instagram, TikTok, and LinkedIn, and source-linked evidence becomes a cited report.
-* [5dive](https://github.com/5dive-ai/5dive) ⭐ 137 | 🐛 4 | 🌐 Shell | 📅 2026-11-29 - Runs a team of AI agents on your own Linux server. Each agent is a Linux user running Codex, Claude Code or another official agent CLI as a systemd service, and you message them on Telegram or Discord.
+* [Jev Social](https://github.com/socai-io/jev-social) ⭐ 226 | 🐛 13 | 🌐 JavaScript | 📅 2026-11-08 - Read-only social research agent where Jev chooses bounded operations, the local `socai CLI` drives signed-in Chrome on Instagram, TikTok, and LinkedIn, and source-linked evidence becomes a cited report.
+* [5dive](https://github.com/5dive-ai/5dive) ⭐ 138 | 🐛 8 | 🌐 Shell | 📅 2026-12-01 - Runs a team of AI agents on your own Linux server. Each agent is a Linux user running Codex, Claude Code or another official agent CLI as a systemd service, and you message them on Telegram or Discord.
 * [YYLO](https://github.com/yylo-dev/yylo) ⭐ 69 | 🐛 23 | 🌐 Python | 📅 2026-11-27 - Command-line orchestrator for coding agents with typed task, validation, merge, and release-readiness boundaries. Each task gets a dedicated branch/worktree, the merge queue owns risk-based review, and subagents such as Pi and Codex do the work.
 
 ## Prompts
 
 * [AILesson Prompts](https://ailesson.io/prompts) - 300+ practical prompt recipes for work, learning, research, planning, and everyday tasks.
-* [OrcaPromptVault](https://github.com/Continuum-AI-Corp/OrcaPromptVault) ⭐ 606 | 🐛 0 | 📅 2026-10-01 - 119 production system prompts and tool schemas from 43 shipping AI products, 44 of them recorded off the wire with the command that reproduces each; every file marked as recorded or as reported by the model.
+* [OrcaPromptVault](https://github.com/Continuum-AI-Corp/OrcaPromptVault) ⭐ 624 | 🐛 0 | 📅 2026-10-01 - 119 production system prompts and tool schemas from 43 shipping AI products, 44 of them recorded off the wire with the command that reproduces each; every file marked as recorded or as reported by the model.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
